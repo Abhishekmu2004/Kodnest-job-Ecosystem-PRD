@@ -1,0 +1,2 @@
+-- Optional init script for local Postgres
+-- Extend as needed for seeds or schema tweaks
